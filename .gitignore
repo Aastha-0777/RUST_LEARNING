@@ -1,0 +1,6 @@
+# Rust build output
+target/
+
+# Windows executables and debug symbols
+*.exe
+*.pdb
