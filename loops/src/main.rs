@@ -50,9 +50,13 @@ fn main() {
 
     // using for loop over a RANGE and reversing it
 
-    for number in (1..7).rev() {
-        println!("{}!", number);
+    // for number in (1..7).rev() {
+    //     println!("{}!", number);
+    // }
+    // println!("LIFTOFF!!!");
+
+    loop{
+        println!("🦀 RUST is BEAUTIFULL!!!");
     }
-    println!("LIFTOFF!!!");
 
 }
