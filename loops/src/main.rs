@@ -1,5 +1,10 @@
 fn main() {
+    
     println!("Hello, world!");
+
+    loop{
+        println!("🦀 RUST is BEAUTIFULL!!!");
+    }
 
     // basic loop:- using loop keyword
     // it will run forever until you explicitly tell it to stop
@@ -54,9 +59,5 @@ fn main() {
     //     println!("{}!", number);
     // }
     // println!("LIFTOFF!!!");
-
-    loop{
-        println!("🦀 RUST is BEAUTIFULL!!!");
-    }
 
 }
